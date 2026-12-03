@@ -1,6 +1,6 @@
 import React from "react";
 
-const NotesList = ({ notes, deleteNote, editNote, toggleFavorite, isBin, restoreNote, permanentDelete }) => {
+const NotesList = ({ notes, deleteNote, editNote, toggleFavorite, isBin }) => {
   return (
     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
       {notes.map((note) => (
